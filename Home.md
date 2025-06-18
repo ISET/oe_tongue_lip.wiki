@@ -9,7 +9,7 @@ This study explores the potential of quantitative autofluorescence imaging (AFI)
 The full paper is available at ...
 
 ## Computational
-This repository depends on [ISETCam](https://github.com/ISET/isetcam/wiki) and [isetfluorescence](). To run this code, please download those repositories and this one (oe_tongue_lip). Place them on your path. 
+This repository depends on [ISETCam](https://github.com/ISET/isetcam/wiki) and [isetfluorescence](https://github.com/ISET/isetfluorescence/wiki). To run this code, please download those repositories and this one (oe_tongue_lip). Place them on your path. 
 
 ## Figures
 
