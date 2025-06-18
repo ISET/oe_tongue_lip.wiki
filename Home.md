@@ -11,6 +11,8 @@ The full paper is available at ...
 ## Computational
 This repository depends on [ISETCam](https://github.com/ISET/isetcam/wiki) and [isetfluorescence](https://github.com/ISET/isetfluorescence/wiki). To run this code, please download those repositories and this one (oe_tongue_lip). Place them on your path. 
 
+The figures are pasted below.  To see the script we used to create the figures, click on the link on the figure number. 
+
 ## Figures
 
 ![image](https://github.com/user-attachments/assets/f664e6bf-cf8f-4ac1-968b-d7339ce37b81)
