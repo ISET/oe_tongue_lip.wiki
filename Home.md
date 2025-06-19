@@ -19,7 +19,9 @@ The figures are pasted below.  To see the script we used to create the figures, 
 
 [Figure 1](https://htmlpreview.github.io/?https://github.com/ISET/oe_tongue_lip/blob/main/figures/oeFigure1_LightCalibration.html).  A, B: Geometry and filters for the light measurement. These panels depict the measurement of the excitation lights. The nominal wavelengths for the lights are 405 nm, 415 nm, and 450 nm, but their actual peak wavelengths are 408 nm, 416 nm, and 444 nm, respectively. To minimize unwanted long-wavelength light, the excitation lights pass through a 450 nm short-pass filter. The graph in panel B displays the spectral radiance of these excitation lights on a logarithmic scale.  C, D: Geometry and filters for the oral cavity measurement. These panels show the setup for measuring light from the oral cavity. This arrangement is similar to the light measurement setup, but a 475 nm long-pass filter is positioned in front of the spectroradiometer. The graph in panel D shows the spectral fluorescence emitted from the dorsal tongue when illuminated with a 415 nm excitation light, also on a logarithmic scale. Note that the measured wavelength range for fluorescence is 500-700 nm, and the fluorescence signal is approximately four orders of magnitude lower than the peak radiance of the excitation light. The 475 nm long-pass filter is crucial for blocking reflected excitation light, which enables the long exposure time needed to detect the weak fluorescent signal.
 
-===
+
+***
+
 
 <img width="761" alt="image" src="https://github.com/user-attachments/assets/951dee0e-25af-4858-a6cd-c99517de3fd4" />
 
@@ -30,6 +32,8 @@ fluorescence levels exceeds the unwanted reflected light by an order of magnitud
 and reflectance show evidence of blood absorption with dips at 540 and 580 nm.
 
 
+***
+
 <img width="718" alt="image" src="https://github.com/user-attachments/assets/ff8fb00a-d060-46cd-815b-e905e14cf354" />
 
 Figure 3. Fluorescence measured with the three different excitation lights. Lines of the same color used the
@@ -39,6 +43,8 @@ Tongue fluorescence. The data are very similar in the 500-600 nm, again with mor
 415 nm excitation light. However, there is more variation between subjects in the fluorescence measured in the
 600 - 700 nm band, which we explain in the analysis. All curves are scaled to 1 at 520 nm.
 
+***
+
 <img width="741" alt="image" src="https://github.com/user-attachments/assets/f793f166-d1e1-4d98-9383-d90d2b8962dd" />
 
 Figure 4. Spectral radiance of dorsal tongue and inner lip oral mucosal tissue measured with excitation lights at
@@ -46,6 +52,8 @@ Figure 4. Spectral radiance of dorsal tongue and inner lip oral mucosal tissue m
 light intensities, and different locations on the dorsal tongue (solid line) or on the inner lip (dashed line). The
 spectral radiance curves are scaled to 1 at 520 nm.
 
+
+***
 
 <img width="741" alt="image" src="https://github.com/user-attachments/assets/f273fe65-3842-4dbc-80a3-e3587048aa4d" />
 
@@ -56,12 +64,15 @@ the surface may contain both porphyrin and chlorophyll-a. The chlorophyll-a can 
 such as leafy vegetables. (B) The spectral emissions of the fluorophores. The collagen is illustrated after
 transmission through the blood. Filtering by the blood creates the local minima near 540 and 577 nm.
 
+***
+
 <img width="578" alt="image" src="https://github.com/user-attachments/assets/8239513f-0c02-4b95-a50c-99b3b19dc9f5" />
 
 Figure 6. Tongue bulk fluorescence from the 405/415 nm excitation lights. Each panel shows a different subject.
 The data include different excitation light intensities, different days and locations. The gray shaded curves are
 measurements, scaled to 1 at 520 nm, and the dashed black curves are model fits.
 
+***
 
 <img width="578" alt="image" src="https://github.com/user-attachments/assets/f096de63-cad9-4253-b108-bfb603babbfd" />
 
@@ -69,17 +80,23 @@ Figure 7. Lip bulk fluorescence from the 405/415 nm excitation lights. Each pane
 curves include different excitation light intensities, different days and locations. The gray shaded curves are
 measurements, scaled to 1 at 520 nm, and the dashed black curves are model fits.
 
+***
+
 <img width="663" alt="image" src="https://github.com/user-attachments/assets/d7cc24e2-463c-499d-bda6-5b3deed5d99f" />
 
 Figure 8. Tongue bulk fluorescence from a 450 nm excitation light. Each panel shows a different subject. The
 curves include different excitation light intensities, different days and locations. The gray shaded curves are
 measurements, scaled to 1 at 520 nm, and the dashed black curves are model fits.
 
+***
+
 <img width="663" alt="image" src="https://github.com/user-attachments/assets/c5741381-d62c-4321-8029-73bf3b8afba3" />
 
 Figure 9. Lip bulk fluorescence and model fits from a 450 nm excitation light. Each panel shows a different
 subject. The curves include different excitation light intensities, different days and locations. The gray shaded
 curves are measurements, scaled to 1 at 520 nm, and the dashed black curves are model fits.
+
+***
 
 <img width="774" alt="image" src="https://github.com/user-attachments/assets/6abdd6ff-be9c-4102-aaf9-6e38cadde6a4" />
 
